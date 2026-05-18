@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <title>If-Else</title>
+    </head>
+    <Body>
+        <button onclick="check()">Ấn để đăng nhập</button>
+        <p id="thongbao"></p>
+        <p id="pass"></p>
+        <script>
+            function check(){
+            let userName = prompt('Nhập tên người dùng');
+            let user = document.getElementById('thongbao');
+            user.innerHTML = '';
+            if (userName == null){
+                return user.innerHTML='Canceled';
+            }
+            if (userName !== "Admin"){
+                return user.innerHTML="I don't know you!";
+            }
+            let password = prompt('Nhập mật khẩu');
+            let pass = document.getElementById('pass');
+            if(password == null){
+                return pass.innerHTML='Canceled';
+            }
+            if (password !== "TheMaster"){
+                return pass.innerHTML='Wrong password';
+            }
+            user.innerHTML = '';
+            return pass.innerHTML = 'Welcome';
+            }
+        </script>
+    </Body>
+</html>
